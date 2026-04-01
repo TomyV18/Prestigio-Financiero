@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Prestigio Financiero</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(90deg, #1e293b, #0f172a);
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: #e2e8f0;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+        .hero {
+            height: 600px;
+            background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.9)),url('fotos/foto.webp');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 10%;
+        }
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #94a3b8;
+        }
+
+        .section {
+            padding: 60px 10%;
+        }
+
+        .section h2 {
+            margin-bottom: 20px;
+            color: #38bdf8;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .highlight {
+            color: #38bdf8;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #020617;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            color: #64748b;
+        }
+        .hero-content h2 {
+    font-size: 25px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    color: #cbd5f5;
+}
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Prestigio Financiero</h1>
+    <nav>
+        <a href="#mision">Misión</a>
+        <a href="#vision">Visión</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#problemas">Soluciones</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Asesoramiento Financiero Inteligente</h2>
+</section>
+<section class="section">
+        <div class="hero-content">
+        <h2>Impulsamos decisiones económicas estratégicas para maximizar tu crecimiento y estabilidad.</h2>
+    </div>
+
+</section>
+
+<section class="section" id="mision">
+    <h2> Misión</h2>
+    <p>
+        Brindar asesoramiento financiero confiable que optimice los recursos y maximice el valor económico de nuestros clientes.
+    </p>
+</section>
+
+<section class="section" id="vision">
+    <h2> Visión</h2>
+    <p>
+        Ser la consultora financiera de referencia, destacada por su transparencia, precisión y resultados.
+    </p>
+</section>
+
+<section class="section" id="clientes">
+    <h2> Cliente Objetivo</h2>
+
+    <div class="card-container">
+        <div class="card">
+            <h3> Perfil General</h3>
+            <p>
+                Personas y empresas que buscan mejorar su situación financiera, invertir mejor y administrar sus recursos con seguridad y respaldo profesional.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3> Personas</h3>
+            <p><span class="highlight">Edad:</span> 25 a 55 años</p>
+            <p><span class="highlight">Nivel:</span> Medio / Medio-alto</p>
+            <p><span class="highlight">Perfil:</span> Profesionales, emprendedores o empleados estables</p>
+            <br>
+            <p><strong>Necesidades:</strong></p>
+            <ul>
+                <li>Aprender a invertir</li>
+                <li>Ahorrar mejor</li>
+                <li>Reducir riesgos</li>
+                <li>Planificar su futuro</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3> Empresas (PYMES)</h3>
+            <p>
+                Negocios en crecimiento con necesidad de mejorar su gestión financiera.
+            </p>
+            <br>
+            <p><strong>Necesidades:</strong></p>
+            <ul>
+                <li>Ordenar sus finanzas</li>
+                <li>Reducir costos</li>
+                <li>Aumentar rentabilidad</li>
+                <li>Tomar mejores decisiones</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="problemas">
+    <h2> Problemas que Resolviendo</h2>
+
+    <div class="card-container">
+        <div class="card">Mala gestión del dinero</div>
+        <div class="card">Falta de planificación financiera</div>
+        <div class="card">Decisiones impulsivas</div>
+        <div class="card">Desconocimiento de inversiones</div>
+    </div>
+</section>
+
+<section class="section">
+    <h2> Resumen</h2>
+    <p>
+        El cliente objetivo de Prestigio Financiero está compuesto por individuos y pymes que buscan optimizar sus recursos, mejorar su toma de decisiones económicas y alcanzar estabilidad y crecimiento financiero mediante asesoramiento profesional.
+    </p>
+</section>
+
+<footer>
+    <p>Prestigio Financiero</p>
+</footer>
+
+</body>
+</html>
