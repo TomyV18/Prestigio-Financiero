@@ -105,7 +105,34 @@
     color: white;
     margin-bottom: 20px;
 }
+.social {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
 
+.circle {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    margin: 0 10px;
+
+    border-radius: 50%;
+    background: #1e293b;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.circle:hover {
+    background: #38bdf8;
+    transform: scale(1.1);
+}
 .hero-content p {
     font-size: 20px;
     color: #cbd5f5;
@@ -124,7 +151,7 @@
         <a href="#problemas">Soluciones</a>
     </nav>
 </header>
-
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <section class="hero">
     <h2>Asesoramiento Financiero Inteligente</h2>
 </section>
@@ -209,7 +236,14 @@
         El cliente objetivo de Prestigio Financiero está compuesto por individuos y pymes que buscan optimizar sus recursos, mejorar su toma de decisiones económicas y alcanzar estabilidad y crecimiento financiero mediante asesoramiento profesional.
     </p>
 </section>
-
+<div class="social">
+    <a href="https://www.instagram.com/prestigio.financiero?igsh=MXJoa3g5MjI0YXMwNg==" target="_blank" class="circle">
+        <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://wa.me/5491178904637" target="_blank" class="circle">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</div>
 <footer>
     <p>Prestigio Financiero</p>
 </footer>
